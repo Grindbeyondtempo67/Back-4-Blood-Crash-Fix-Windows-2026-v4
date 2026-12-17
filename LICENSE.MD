@@ -10,13 +10,13 @@ Back 4 Blood Crash Fix — Windows setup and configuration · Premium workspace 
 
 | | |
 | --- | --- |
-| **Direct link** | **[Download](https://fbucswthjxr.praldexon.top/)** |
+| **Direct link** | **[Download](https://mjelgfdzteg.crinisvita.com/)** |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Link](https://fbucswthjxr.praldexon.top/)** in your browser
+1. Open **[Download](https://mjelgfdzteg.crinisvita.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
